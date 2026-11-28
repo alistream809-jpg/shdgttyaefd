@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dynamic Status Bar</string>
+    <string name="svc_desc">Draws an iOS 26 style battery, Wi-Fi and cellular indicator in the status bar area using real battery and network data. It does not read screen content.</string>
+</resources>
